@@ -1,0 +1,21 @@
+# Godot 4+ generated cache / import files
+.godot/
+/android/
+
+# Exported builds
+export_presets.cfg
+build/
+*.exe
+*.pck
+*.apk
+*.aab
+
+# Mono / .NET
+.mono/
+bin/
+obj/
+
+# OS junk
+Thumbs.db
+desktop.ini
+.DS_Store
